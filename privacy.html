@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · CatFactory</title>
+<meta name="description" content="Privacy Policy for CatFactory.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="brand" href="./">CatFactory</a>
+<nav><a href="./">Home</a><a href="terms.html">Terms</a><a href="privacy.html" aria-current="page">Privacy</a></nav>
+</header>
+<main>
+<h1>Privacy Policy</h1>
+<p class="date">Last updated: November 30, 2026</p>
+<p>This policy describes how CatFactory, a personal macOS software project, handles information. CatFactory is local-first: it is designed to do its work on your Mac. Some optional features contact other services, as described below.</p>
+
+<h2>Information kept on your Mac</h2>
+<p>CatFactory stores the following locally:</p>
+<ul>
+<li>media you import or download, and license and source details for it;</li>
+<li>analysis of that media, such as detected subjects, motion and sound;</li>
+<li>your projects, rendered and exported videos, settings, and your keep or reject choices;</li>
+<li>diagnostic log files, which can include file names and error details;</li>
+<li>API keys you enter, which are saved in the macOS Keychain.</li>
+</ul>
+<p>Local data is protected by your Mac and your user account. Backup or sync software you use may copy it.</p>
+
+<h2>When information leaves your Mac</h2>
+<ul>
+<li><strong>Media search and download.</strong> When you search for media, or when automatic generation looks for missing media (a setting you can turn off), search words are sent to the sources used, such as Openverse, Wikimedia Commons, Pixabay, Pexels or Freesound. Search words can be derived from the idea you typed. Where a source requires your API key, the key is sent to that source.</li>
+<li><strong>Optional Claude features.</strong> If you add an Anthropic API key, text such as your themes and ideas can be sent to Anthropic to write captions or storyboards. If you also turn on clip description, a few still frames from a clip are sent.</li>
+<li><strong>On-device AI.</strong> If you use a local model through Ollama, or Apple's on-device model, CatFactory sends prompts to that software on your Mac. That software has its own terms and settings.</li>
+</ul>
+<p>As with any internet request, these services receive technical information such as your IP address, and handle data under their own privacy policies.</p>
+
+<h2>TikTok integration (planned)</h2>
+<p>CatFactory plans to offer an optional connection to your own TikTok account for private content-performance analysis. It is not yet available. It is intended to work as follows:</p>
+<ul>
+<li>You authorize the connection through TikTok. CatFactory does not ask for your TikTok password.</li>
+<li>CatFactory retrieves only information allowed by the permissions you approve. Depending on those permissions, this may include basic account or profile details, a list of your videos, video details such as titles, descriptions, dates and durations, and performance figures such as view, like, comment and share counts.</li>
+<li>The information is used to show and analyze your own content's performance, and to inform the videos you create in CatFactory.</li>
+<li>CatFactory does not use the TikTok connection to publish, edit or delete videos.</li>
+<li>Retrieved information and the access credentials needed for the connection are intended to be stored on your Mac.</li>
+</ul>
+<p>This policy will be updated before the feature is made available if its design differs from this description, for example if a server is needed to complete authorization or if performance data would be sent to another service.</p>
+
+<h2>Sharing, selling and advertising</h2>
+<p>CatFactory does not sell personal information or TikTok data, and does not use them for advertising. The app does not include advertising or usage-tracking code. Information is sent to other services only as needed for the features described above.</p>
+
+<h2>Keeping and deleting data</h2>
+<p>Local data stays until you delete it. In the app you can delete library items and generated videos; rejecting a generated video deletes its files and record. Preference history and logs may remain.</p>
+<p>To remove everything, delete CatFactory's library folder (by default <code>~/Library/Application Support/CatFactory</code>), its export folder (by default <code>~/Movies/CatFactory</code>), any other copies you made, and the CatFactory entries in Keychain Access. You can revoke TikTok access at any time in your TikTok account settings. Revoking access stops further retrieval; delete the local data to remove what was already retrieved.</p>
+
+<h2>Children</h2>
+<p>CatFactory is not directed to children under 13.</p>
+
+<h2>This website</h2>
+<p>These pages use no cookies, analytics or scripts of their own. The site is hosted on GitHub Pages, and GitHub may log technical information about visitors under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+
+<h2>Changes</h2>
+<p>Updates to this policy will be posted on this page with a new date.</p>
+
+<h2>Contact</h2>
+<p>Questions can be raised through the <a href="https://github.com/rm0602/catfactory-site/issues">issue tracker for this site</a>. Issues are public, so do not include personal or account information.</p>
+</main>
+<footer>CatFactory is a personal software project. It is not affiliated with, endorsed by, or sponsored by TikTok.</footer>
+</body>
+</html>
