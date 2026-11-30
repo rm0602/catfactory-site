@@ -24,7 +24,8 @@
 <li>analysis of that media, such as detected subjects, motion and sound;</li>
 <li>your projects, rendered and exported videos, settings, and your keep or reject choices;</li>
 <li>diagnostic log files, which can include file names and error details;</li>
-<li>API keys you enter, which are saved in the macOS Keychain.</li>
+<li>if you use the Performance area: TikTok account details, your list of posts, performance figures you retrieve, type or import, and analysis, models and predictions derived from them and your videos;</li>
+<li>API keys you enter, and the TikTok connection's session token, which are saved in the macOS Keychain.</li>
 </ul>
 <p>Local data is protected by your Mac and your user account. Backup or sync software you use may copy it.</p>
 
@@ -45,13 +46,31 @@
 <li>The information is used to show and analyze your own content's performance, and to inform the videos you create in CatFactory. Retrieved performance information is intended to be stored on your Mac.</li>
 <li>CatFactory does not publish to TikTok, and does not use the connection to edit or delete videos.</li>
 </ul>
-<p>Before the connection is made available, this policy will be updated to state what the backend service stores, where and for how long, which providers host it, and how to request deletion of anything it holds.</p>
+<p>If your profile has a picture, the app loads it from the address TikTok provides.</p>
+
+<h3>What the backend service stores, and for how long</h3>
+<ul>
+<li><strong>One record per connection:</strong> your TikTok access and refresh tokens, your TikTok account identifier for this app (open ID), the permissions granted and the token expiry times. The record is encrypted and is indexed by a one-way hash of a random session token that your Mac holds. It is not indexed by your name or account.</li>
+<li><strong>How long:</strong> until you disconnect in the app, until the service finds that TikTok has ended the authorization, or until the refresh token expires (TikTok currently issues these for 180 days, and refreshing the connection can renew that period).</li>
+<li><strong>Sign-in protection:</strong> a random single-use marker for each sign-in attempt, kept for about 10 minutes.</li>
+<li><strong>Not stored:</strong> account details and video information pass through the service to your Mac and are not saved by it. The service keeps no request logs of its own.</li>
+</ul>
+
+<h3>Hosting provider</h3>
+<p>The service is designed to run on Cloudflare (Workers and Durable Objects). Cloudflare processes requests, including your IP address, which is also used to limit request rates, and chooses where the stored records are located, which may be outside your country. Cloudflare's storage keeps a recovery history for up to 30 days, so a deleted record may remain recoverable for that period. Cloudflare handles information under its <a href="https://www.cloudflare.com/privacypolicy/">Privacy Policy</a>.</p>
+
+<h3 id="tiktok-deletion">Deleting what the backend holds</h3>
+<ul>
+<li>In CatFactory, choose <strong>Disconnect</strong> in the Performance area. This asks the service to revoke the authorization at TikTok and delete the record.</li>
+<li>If the app reports that the service could not be reached, or you can no longer use the app, remove CatFactory's access in your TikTok account settings. The tokens then stop working; the record is deleted when the service next tries to use it and finds this, or otherwise when it expires.</li>
+<li>Because records are not indexed by name or account, disconnecting in the app is the way to delete a particular record straight away. For questions about deletion, see <a href="#contact">Contact</a>.</li>
+</ul>
 
 <h2>Sharing, selling and advertising</h2>
 <p>CatFactory does not sell personal information or TikTok data, and does not use them for advertising. The app does not include advertising or usage-tracking code. Information is sent to other services, including the authorization backend and its hosting providers, only as needed for the features described above.</p>
 
 <h2>Keeping and deleting data</h2>
-<p>Data on your Mac stays until you delete it. In the app you can delete library items and generated videos; rejecting a generated video deletes its files and record. Preference history and logs may remain.</p>
+<p>Data on your Mac stays until you delete it. In the app you can delete library items and generated videos; rejecting a generated video deletes its files and record. Preference history and logs may remain. In the Performance area, disconnecting removes the saved account details and session token but keeps your posts and figures. Removing a post deletes it and its figures; derived analysis, models and predictions may remain until you delete the library folder.</p>
 <p>To remove everything, delete CatFactory's library folder (by default <code>~/Library/Application Support/CatFactory</code>), its export folder (by default <code>~/Movies/CatFactory</code>), any other copies you made, and the CatFactory entries in Keychain Access. You can revoke TikTok access at any time in your TikTok account settings. Revoking access stops further retrieval; delete the local data to remove what was already retrieved. Deleting local data does not by itself delete anything held by the authorization backend.</p>
 
 <h2>Children</h2>
@@ -63,7 +82,7 @@
 <h2>Changes</h2>
 <p>Updates to this policy will be posted on this page with a new date.</p>
 
-<h2>Contact</h2>
+<h2 id="contact">Contact</h2>
 <p>For support or privacy questions, use the <a href="https://github.com/rm0602/catfactory-site/issues">issue tracker for this site</a>. Issues are public, so do not include personal or account information.</p>
 </main>
 <footer>
