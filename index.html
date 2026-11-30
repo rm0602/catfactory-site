@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CatFactory</title>
-<meta name="description" content="CatFactory is a personal macOS app for making short vertical cat meme videos.">
+<title>CatFactory · Short-form cat videos on your Mac</title>
+<meta name="description" content="CatFactory is a macOS application that helps creators produce short-form cat and meme videos.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,19 +13,47 @@
 <nav><a href="./" aria-current="page">Home</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></nav>
 </header>
 <main>
-<h1>CatFactory</h1>
-<p class="lead">A personal macOS app for making short, vertical cat meme videos.</p>
-<p>CatFactory runs on the user's own Mac. It organizes footage and other media, assembles short videos with captions, graphics, voices and sound, lets the user review and edit them, and exports video files.</p>
-<h2>TikTok connection (planned)</h2>
-<p>A planned integration will let an authorized user connect their own TikTok account so CatFactory can retrieve permitted account and video information for private content-performance analysis. It is not yet available. CatFactory does not use the TikTok connection to publish videos.</p>
-<h2>Availability</h2>
-<p>CatFactory is a private project and is not offered for public download or sale.</p>
-<h2>Legal</h2>
+<section class="hero">
+<h1>Short-form cat videos, made on your Mac.</h1>
+<p class="lead">CatFactory is a macOS application that helps creators produce vertical cat and meme videos, and is being built to help them understand how that content performs.</p>
+<p class="meta">For Apple silicon Macs running macOS 26 or later. Not yet available for download.</p>
+<p class="legal"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="#support">Support</a></p>
+</section>
+
+<h2>What CatFactory does</h2>
+<div class="grid">
+<div><h3>Create short-form videos</h3><p>Turns your clips and photos into vertical videos with captions, graphics, voices, sound effects and music.</p></div>
+<div><h3>Full Auto storyboards</h3><p>Start from an idea. CatFactory plans the scenes, chooses suitable media and assembles a video of the length you pick.</p></div>
+<div><h3>Local AI creative help</h3><p>With a local model installed through Ollama, storyboards and captions can be written on your Mac. Built-in writing is used when it is unavailable.</p></div>
+<div><h3>Edit and export</h3><p>Review each result, adjust text, clips, layers, voice and sound, then export a 1080 × 1920 MP4.</p></div>
+</div>
+<p><strong>Content-performance analysis (planned).</strong> Analysis of how your own TikTok videos perform is planned and is not yet available.</p>
+
+<h2>How it works</h2>
+<ol class="steps">
+<li><strong>Add your media.</strong> Import clips and photos, or find openly licensed media with its license details.</li>
+<li><strong>Describe or choose.</strong> Enter an idea for Full Auto, or pick footage, a theme and a format yourself.</li>
+<li><strong>Review and edit.</strong> Keep, change, regenerate or reject each video.</li>
+<li><strong>Export.</strong> Save the finished MP4 to your Mac and share it yourself.</li>
+</ol>
+
+<h2 id="tiktok">TikTok Integration</h2>
+<p>CatFactory is designed to let you optionally connect your own TikTok account, with your authorization, so it can retrieve permitted account and video information for content-performance analysis. <strong>This integration is in development and is not yet available.</strong></p>
 <ul>
-<li><a href="terms.html">Terms of Service</a></li>
-<li><a href="privacy.html">Privacy Policy</a></li>
+<li>Connecting is optional. Video creation, editing and export do not depend on it.</li>
+<li>You sign in and approve permissions with TikTok. CatFactory does not ask for your TikTok password.</li>
+<li><strong>CatFactory does not publish to TikTok.</strong></li>
+<li>You can remove access at any time in your TikTok account settings.</li>
 </ul>
+<p>Details are in the <a href="privacy.html#tiktok">Privacy Policy</a>.</p>
+
+<h2 id="support">Support and contact</h2>
+<p>For questions or problems, <a href="https://github.com/rm0602/catfactory-site/issues">open an issue on GitHub</a>. Issues are public, so do not include passwords, keys or personal or account information.</p>
+<p><a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a></p>
 </main>
-<footer>CatFactory is a personal software project. It is not affiliated with, endorsed by, or sponsored by TikTok.</footer>
+<footer>
+<p><a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a> · <a href="https://github.com/rm0602/catfactory-site/issues">Support</a></p>
+<p>CatFactory is not affiliated with, endorsed by, or sponsored by TikTok.</p>
+</footer>
 </body>
 </html>
